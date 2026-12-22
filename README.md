@@ -361,8 +361,6 @@ Faculty of Computers and Artificial Intelligence · 2022–2026
 <img src="https://github-profile-summary-cards.vercel.app/api/cards/stats?username=omarsayed1234&amp;theme=github_dark" width="47%" alt="GitHub statistics"/>
 <img src="https://github-profile-summary-cards.vercel.app/api/cards/productive-time?username=omarsayed1234&amp;theme=github_dark&amp;utcOffset=2" width="47%" alt="Contribution time distribution"/>
 
-<img src="https://github-readme-activity-graph.vercel.app/graph?username=omarsayed1234&amp;bg_color=0b1520&amp;color=8ceaf2&amp;line=25cbdc&amp;point=effdff&amp;area=true&amp;hide_border=true" width="95%" alt="GitHub contribution activity graph"/>
-
 [Native contribution calendar](https://github.com/omarsayed1234#contribution-activity) · [All repositories](https://github.com/omarsayed1234?tab=repositories)
 
 <sub>Dynamic cards use public GitHub activity via external read-only image services and may be cached.</sub>

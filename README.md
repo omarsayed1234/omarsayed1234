@@ -12,19 +12,15 @@ Building practical AI applications from data and retrieval to APIs, evaluation a
 
 </div>
 
-## Engineering focus
+## About me
 
-I am **Omar Sayed Aly**, an AI engineer with a computer science background from Helwan University. I build intelligent applications that connect language models, retrieval, structured data and backend services to solve real problems.
+I’m **Omar Sayed Aly**, an AI Engineer with a Computer Science background from Helwan University, Egypt. I build practical AI applications across the full engineering workflow — from data, retrieval and language models to secure APIs, automation, evaluation and user-facing products.
 
-| Focus | What I work on |
-| :--- | :--- |
-| **LLM systems** | Prompt engineering, structured outputs, provider integration and grounded assistants |
-| **RAG** | Document ingestion, chunking, embeddings, semantic retrieval, vector databases and source evidence |
-| **Agentic AI & automation** | Tool calling, workflow orchestration, browser automation and API integrations |
-| **AI backends** | FastAPI, async Python, PostgreSQL, validation, access control and testing |
-| **Applied ML** | Classification, predictive analytics, computer vision and natural language processing |
+**My focus:** LLM engineering, retrieval-augmented generation, agentic systems, AI automation and AI-powered backend services.
 
-## Selected engineering work
+`THINK` → LLMs & reasoning &nbsp; · &nbsp; `RETRIEVE` → evidence & knowledge &nbsp; · &nbsp; `ACT` → tools, workflows & APIs
+
+## Featured projects
 
 <table>
 <tr>
@@ -45,20 +41,24 @@ I am **Omar Sayed Aly**, an AI engineer with a computer science background from 
 </tr>
 </table>
 
-### Product case studies
+### Product engineering case studies
 
-**Aetheria AI — AI-powered education platform**  
-A multi-tenant backend connecting curriculum-aware RAG tutoring, AI-assisted quiz generation, assessment, automated grading, mastery tracking and role-based access.  
-`FastAPI` `SQLAlchemy` `PostgreSQL` `pgvector` `RAG`
+<table>
+<tr>
+<td width="40%"><img src="assets/aetheria-case.svg" width="100%" alt="Original Aetheria AI case study artwork"/></td>
+<td width="60%" valign="top"><h3>Aetheria AI</h3><p><b>Multi-tenant AI education platform.</b> Curriculum-aware RAG tutor, governed quiz engine, automated grading, mastery tracking, and role-based workflows for schools, teachers, students and parents.</p><code>FastAPI</code> <code>PostgreSQL</code> <code>pgvector</code> <code>SQLAlchemy</code> <code>JWT / RBAC</code><p><b>Engineering record:</b> 85 unique API routes and 113 passing automated tests, as reported in the project record. Not independently rerun here.</p></td>
+</tr>
+<tr>
+<td><img src="assets/procurement-case.svg" width="100%" alt="Original Procurement AI case study artwork"/></td>
+<td valign="top"><h3>Procurement AI</h3><p><b>AI-assisted procurement prototype.</b> Document-aware assistance for vendor information, purchase requests and procurement workflows; explores structured enterprise automation.</p><code>Document intelligence</code> <code>LLMs</code> <code>Workflow automation</code><p><sub>Prototype and case study.</sub></p></td>
+</tr>
+<tr>
+<td><img src="assets/omar-os-case.svg" width="100%" alt="Original Omar OS case study artwork"/></td>
+<td valign="top"><h3>Omar OS</h3><p><b>Interactive AI engineering portfolio.</b> Cinematic project presentations, a retrieval-grounded Digital Twin concept, guided robot interaction and a private owner control center.</p><code>Next.js</code> <code>RAG</code> <code>TypeScript</code><p><sub>Public launch in preparation.</sub></p></td>
+</tr>
+</table>
 
-**Procurement AI — procurement workflow prototype**  
-A document-aware prototype exploring AI assistance for vendor information, purchase requests and procurement workflows.  
-`Document intelligence` `AI-assisted workflows` `Prototype`
-
-**Omar OS — personal AI portfolio**  
-A cinematic engineering portfolio with a Digital Twin concept, project case studies and guided interaction. Public launch in preparation.
-
-*Public source links for these case studies are not yet listed.*
+*Case-study artwork is illustrative; public repository or demo links will be added when available.*
 
 ### Applied ML & computer vision
 
@@ -69,46 +69,101 @@ A cinematic engineering portfolio with a Digital Twin concept, project case stud
 | [BBC News Classifier](https://github.com/omarsayed1234/bbc-news-classifier-BERT-LSTM-) | NLP text classification using BERT and LSTM |
 | [Text Summarization](https://github.com/omarsayed1234/text-summrization) | Natural language processing notebook |
 
-## Technical toolkit
+## Technical arsenal
 
-**Core engineering**
+The tools and engineering concepts I have studied or applied across AI, backend development and data projects. Familiarity and active-learning areas are marked separately.
 
-<img src="https://skillicons.dev/icons?i=python,cs,java,cpp,fastapi,postgres,mysql,git&theme=dark" alt="Python, C#, Java, C++, FastAPI, PostgreSQL, MySQL and Git"/>
-
-Python · C# · Java · C++ · SQL · FastAPI · SQLAlchemy · Pydantic · REST APIs · PostgreSQL · pgvector
-
-**AI, retrieval & automation**
-
-![LangChain](https://img.shields.io/badge/LangChain-112e3a?style=flat-square&logo=langchain&logoColor=62e7f1)
-![RAG](https://img.shields.io/badge/RAG-112e3a?style=flat-square&logoColor=62e7f1)
-![Hugging Face](https://img.shields.io/badge/Hugging%20Face-112e3a?style=flat-square&logo=huggingface&logoColor=62e7f1)
-![Pydantic](https://img.shields.io/badge/Pydantic-112e3a?style=flat-square&logo=pydantic&logoColor=62e7f1)
-![Playwright](https://img.shields.io/badge/Playwright-112e3a?style=flat-square&logoColor=62e7f1)
-![Azure AI](https://img.shields.io/badge/Azure%20AI-112e3a?style=flat-square&logoColor=62e7f1)
-
-LangChain · Prompt engineering · Embeddings · Semantic search · Structured outputs · Tool calling · API automation · Playwright · Dataiku
-
-**Machine learning & data**
-
-<img src="https://skillicons.dev/icons?i=pytorch,tensorflow,opencv&theme=dark" alt="PyTorch, TensorFlow and OpenCV"/>
-
-scikit-learn · TensorFlow · Keras · PyTorch · Pandas · NumPy · Matplotlib · Seaborn · CNNs · Transformers · YOLO
-
-**Continuing to deepen:** Agent orchestration (LangGraph, CrewAI, MCP), deployment and Docker, AI evaluation and cloud engineering.
+<table>
+<tr>
+<td width="50%" valign="top">
+<h3>Generative AI &amp; LLMs</h3>
+<img alt="LangChain" src="https://img.shields.io/badge/LangChain-123343?style=flat-square&amp;labelColor=123343&amp;color=123343"/> <img alt="Hugging Face" src="https://img.shields.io/badge/Hugging%20Face-123343?style=flat-square&amp;labelColor=123343&amp;color=123343"/> <img alt="OpenAI APIs" src="https://img.shields.io/badge/OpenAI%20APIs-123343?style=flat-square&amp;labelColor=123343&amp;color=123343"/> <img alt="Gemini" src="https://img.shields.io/badge/Gemini-123343?style=flat-square&amp;labelColor=123343&amp;color=123343"/> <img alt="Groq" src="https://img.shields.io/badge/Groq-123343?style=flat-square&amp;labelColor=123343&amp;color=123343"/> <img alt="Cloudflare AI" src="https://img.shields.io/badge/Cloudflare%20AI-123343?style=flat-square&amp;labelColor=123343&amp;color=123343"/> <img alt="OpenRouter" src="https://img.shields.io/badge/OpenRouter-123343?style=flat-square&amp;labelColor=123343&amp;color=123343"/>
+<p>Prompt engineering · Structured JSON outputs · Pydantic schemas · Tool/function calling · Model/provider integration · Fine-tuning concepts · Mistral · LLM application testing</p>
+</td>
+<td width="50%" valign="top">
+<h3>RAG &amp; Knowledge Systems</h3>
+<img alt="pgvector" src="https://img.shields.io/badge/pgvector-123343?style=flat-square&amp;labelColor=123343&amp;color=123343"/> <img alt="Embeddings" src="https://img.shields.io/badge/Embeddings-123343?style=flat-square&amp;labelColor=123343&amp;color=123343"/> <img alt="Semantic Search" src="https://img.shields.io/badge/Semantic%20Search-123343?style=flat-square&amp;labelColor=123343&amp;color=123343"/> <img alt="PostgreSQL" src="https://img.shields.io/badge/PostgreSQL-123343?style=flat-square&amp;labelColor=123343&amp;color=123343"/>
+<p>Document ingestion &amp; parsing · Chunking &amp; overlap · Vector embeddings · Vector databases · Metadata filtering · Retrieval pipelines · Context management · Source citations · Grounded generation · Retrieval evaluation concepts</p>
+</td>
+</tr>
+<tr>
+<td width="50%" valign="top">
+<h3>Agentic AI &amp; Automation</h3>
+<img alt="LangChain" src="https://img.shields.io/badge/LangChain-123343?style=flat-square&amp;labelColor=123343&amp;color=123343"/> <img alt="Playwright" src="https://img.shields.io/badge/Playwright-123343?style=flat-square&amp;labelColor=123343&amp;color=123343"/> <img alt="Selenium" src="https://img.shields.io/badge/Selenium-123343?style=flat-square&amp;labelColor=123343&amp;color=123343"/> <img alt="BeautifulSoup" src="https://img.shields.io/badge/BeautifulSoup-123343?style=flat-square&amp;labelColor=123343&amp;color=123343"/>
+<p>AI agents · Multi-step workflows · API integrations · Browser automation · Web scraping · Tool calling · Workflow design</p>
+<p><sub>Familiarity / active learning: multi-agent orchestration, LangGraph, CrewAI, MCP, n8n, webhooks, UiPath, Power Automate.</sub></p>
+</td>
+<td width="50%" valign="top">
+<h3>Backend &amp; API Engineering</h3>
+<img src="https://skillicons.dev/icons?i=fastapi,flask,dotnet,postgres,mysql&amp;theme=dark" alt="Backend &amp; API Engineering tools" height="36"/>
+<p>FastAPI · Flask · ASP.NET Core / MVC · REST APIs · SQLAlchemy · Alembic · Pydantic · Asyncio · Multiprocessing · JWT / RBAC · Multi-tenant design · API validation · Automated testing</p>
+</td>
+</tr>
+<tr>
+<td width="50%" valign="top">
+<h3>Programming &amp; CS Foundations</h3>
+<img src="https://skillicons.dev/icons?i=python,cs,java,cpp&amp;theme=dark" alt="Programming &amp; CS Foundations tools" height="36"/>
+<p>Python · C# · Java · C++ · SQL · OOP · Data structures · Algorithms · Problem solving · Asynchronous programming</p>
+</td>
+<td width="50%" valign="top">
+<h3>Machine Learning</h3>
+<img src="https://skillicons.dev/icons?i=sklearn&amp;theme=dark" alt="Machine Learning tools" height="36"/>
+<p>scikit-learn · Classification · Regression · Clustering · Feature engineering · Preprocessing · Model evaluation · Logistic regression · Random Forest · PCA · Imbalanced datasets · Precision / recall / F1</p>
+</td>
+</tr>
+<tr>
+<td width="50%" valign="top">
+<h3>Deep Learning &amp; Computer Vision</h3>
+<img src="https://skillicons.dev/icons?i=pytorch,tensorflow,opencv&amp;theme=dark" alt="Deep Learning &amp; Computer Vision tools" height="36"/>
+<p>TensorFlow · Keras · PyTorch · CNNs · RNNs · LSTMs · Transformers · Transfer learning · DenseNet · EfficientNet · Image classification · Object detection · Image segmentation · YOLO</p>
+</td>
+<td width="50%" valign="top">
+<h3>Natural Language Processing</h3>
+<img alt="BERT" src="https://img.shields.io/badge/BERT-123343?style=flat-square&amp;labelColor=123343&amp;color=123343"/> <img alt="Transformers" src="https://img.shields.io/badge/Transformers-123343?style=flat-square&amp;labelColor=123343&amp;color=123343"/> <img alt="Text Embeddings" src="https://img.shields.io/badge/Text%20Embeddings-123343?style=flat-square&amp;labelColor=123343&amp;color=123343"/>
+<p>Text preprocessing · Tokenization · Sentiment analysis · Text classification · Word2Vec · TF-IDF · Embeddings · Text summarization · Machine translation</p>
+</td>
+</tr>
+<tr>
+<td width="50%" valign="top">
+<h3>Data Science &amp; Analytics</h3>
+<img alt="Pandas" src="https://img.shields.io/badge/Pandas-123343?style=flat-square&amp;labelColor=123343&amp;color=123343"/> <img alt="NumPy" src="https://img.shields.io/badge/NumPy-123343?style=flat-square&amp;labelColor=123343&amp;color=123343"/> <img alt="Matplotlib" src="https://img.shields.io/badge/Matplotlib-123343?style=flat-square&amp;labelColor=123343&amp;color=123343"/> <img alt="Seaborn" src="https://img.shields.io/badge/Seaborn-123343?style=flat-square&amp;labelColor=123343&amp;color=123343"/> <img alt="Dataiku" src="https://img.shields.io/badge/Dataiku-123343?style=flat-square&amp;labelColor=123343&amp;color=123343"/>
+<p>Data cleaning · EDA · Visualization · Predictive analytics · Customer churn · Loan risk modelling · Business insights</p>
+</td>
+<td width="50%" valign="top">
+<h3>Databases &amp; Storage</h3>
+<img src="https://skillicons.dev/icons?i=postgres,mysql,sqlite&amp;theme=dark" alt="Databases &amp; Storage tools" height="36"/>
+<p>PostgreSQL · pgvector · SQL Server · MySQL / MariaDB · SQLite · Oracle SQL / PL/SQL · Relational design · Querying · Migrations · Data access layers</p>
+</td>
+</tr>
+<tr>
+<td width="50%" valign="top">
+<h3>Development, Testing &amp; Cloud</h3>
+<img src="https://skillicons.dev/icons?i=git,github,githubactions,vscode,azure&amp;theme=dark" alt="Development, Testing &amp; Cloud tools" height="36"/>
+<p>Git · GitHub · GitHub Actions / CI · VS Code · Pytest · Playwright · API testing · Reproducible builds · Microsoft Azure AI exploration</p>
+<p><sub>Developing: Docker, containerization, cloud deployment, Azure AI Foundry and production observability.</sub></p>
+</td>
+<td width="50%" valign="top">
+<h3>AI-assisted Development</h3>
+<img alt="Codex" src="https://img.shields.io/badge/Codex-123343?style=flat-square&amp;labelColor=123343&amp;color=123343"/> <img alt="Claude Code" src="https://img.shields.io/badge/Claude%20Code-123343?style=flat-square&amp;labelColor=123343&amp;color=123343"/> <img alt="OpenCode" src="https://img.shields.io/badge/OpenCode-123343?style=flat-square&amp;labelColor=123343&amp;color=123343"/> <img alt="MCP" src="https://img.shields.io/badge/MCP-123343?style=flat-square&amp;labelColor=123343&amp;color=123343"/>
+<p>AI coding workflows · Prompt-driven implementation · Code review · Debugging · Regression tests · Software documentation · Provider configuration</p>
+<p><sub>MCP and agent tooling are areas of ongoing practice.</sub></p>
+</td>
+</tr>
+</table>
 
 ## Experience & education
 
-| Experience | Focus |
-| :--- | :--- |
-| **BBI Consultancy — AI/ML Intern** | Applied ML for business challenges: telecom customer churn, SME loan default risk and exploration of Microsoft Azure generative AI capabilities |
-| **Digital Egypt Pioneers Initiative (DEPI)** | ASP.NET Core development training |
-| **Helwan University — Faculty of Computers and Artificial Intelligence** | Computer Science · 2022–2026 |
+| Organization | Role / field | Work & learning |
+| :--- | :--- | :--- |
+| **BBI Consultancy** | AI/ML Intern | Telecom customer churn prediction, SME loan default risk, and enterprise generative AI exploration with Microsoft Azure AI |
+| **Digital Egypt Pioneers Initiative (DEPI)** | ASP.NET Core development training | Backend fundamentals, C#, OOP and API development |
+| **Summit Technology Solutions (STS)** | Oracle database training | Oracle SQL / PL/SQL and database fundamentals |
+| **Helwan University** | B.Sc. Computer Science · 2022–2026 | Faculty of Computers and Artificial Intelligence |
 
 ## GitHub activity
 
 <div align="center">
 <img src="https://github-profile-summary-cards.vercel.app/api/cards/profile-details?username=omarsayed1234&amp;theme=github_dark" width="95%" alt="GitHub profile activity summary"/>
-
 
 [View all repositories](https://github.com/omarsayed1234?tab=repositories) · [Contribution calendar](https://github.com/omarsayed1234#contribution-activity)
 

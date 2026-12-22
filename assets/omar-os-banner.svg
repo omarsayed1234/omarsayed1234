@@ -1,0 +1,33 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="300" viewBox="0 0 1200 300" role="img" aria-labelledby="title desc">
+<title id="title">Omar Sayed Aly — AI Engineer</title><desc id="desc">Omar OS inspired cyan circuit network, with the words Think. Retrieve. Act.</desc>
+<defs>
+<linearGradient id="bg" x1="0" x2="1" y1="0" y2="1"><stop stop-color="#080e17"/><stop offset=".58" stop-color="#0b1822"/><stop offset="1" stop-color="#062a36"/></linearGradient>
+<radialGradient id="halo"><stop stop-color="#0bddf0" stop-opacity=".27"/><stop offset="1" stop-color="#09d9e9" stop-opacity="0"/></radialGradient>
+<linearGradient id="edge"><stop stop-color="#14d8e6"/><stop offset="1" stop-color="#1a3f58"/></linearGradient>
+<pattern id="grid" width="32" height="32" patternUnits="userSpaceOnUse"><path d="M32 0H0V32" fill="none" stroke="#335164" stroke-opacity=".24" stroke-width="1"/></pattern>
+<filter id="glow" x="-50%" y="-50%" width="200%" height="200%"><feGaussianBlur stdDeviation="3" result="blur"/><feMerge><feMergeNode in="blur"/><feMergeNode in="SourceGraphic"/></feMerge></filter>
+</defs>
+<rect width="1200" height="300" rx="18" fill="url(#bg)"/>
+<rect x="1" y="1" width="1198" height="298" rx="17" fill="url(#grid)"/>
+<ellipse cx="970" cy="148" rx="285" ry="168" fill="url(#halo)"/>
+<path d="M18 57V18h205M1182 243v39H977" fill="none" stroke="url(#edge)" stroke-width="2"/>
+<path d="M43 263H718l22-18h417" fill="none" stroke="#29c5d6" stroke-opacity=".5"/>
+<path d="M46 38h44" stroke="#21d9e6" stroke-width="4" stroke-linecap="round"/>
+<text x="107" y="45" fill="#7de3ef" font-size="15" font-weight="700" font-family="ui-monospace,Consolas,monospace" letter-spacing="3">OMAR OS / ENGINEERING PROFILE</text>
+<text x="48" y="111" fill="#f2f7fc" font-size="55" font-family="Arial,Helvetica,sans-serif" font-weight="800" letter-spacing=".7">OMAR SAYED ALY</text>
+<text x="50" y="150" fill="#20d6e8" font-size="23" font-family="Arial,Helvetica,sans-serif" font-weight="700" letter-spacing="1.7">AI ENGINEER · LLM &amp; AGENTIC SYSTEMS</text>
+<text x="50" y="192" fill="#c6d7e4" font-size="20" font-family="Arial,Helvetica,sans-serif">Building intelligent systems that think, retrieve and act.</text>
+<path d="M50 221h7v7h-7z" fill="#23daea"/><text x="68" y="230" font-family="ui-monospace,Consolas,monospace" font-size="14" fill="#94b5c5" letter-spacing="1">CAIRO, EGYPT  /  APPLIED AI &amp; SOFTWARE</text>
+<g transform="translate(968 148)">
+<circle r="102" fill="#0a1721" fill-opacity=".55" stroke="#31718b" stroke-width="1.5" stroke-dasharray="5 6"/>
+<circle r="84" fill="none" stroke="#17617a" stroke-width="1"/>
+<path d="M-83 -11A84 84 0 0 1 34 -77M82 17A84 84 0 0 1 -30 78" fill="none" stroke="#22dbe8" stroke-width="4" stroke-linecap="round" filter="url(#glow)"/>
+<g fill="none" stroke="#29a5ba" stroke-opacity=".85" stroke-width="1.5">
+<path d="M0 -62L55 -32L55 32L0 62L-55 32L-55 -32Z M0 -62V-18L55 -32M55 32L0 18L0 62M-55 32L0 18L55 32M-55 -32L0 -18L0 18M-55 -32L0 -62M0 -18L55 32 M-55 32L0 -18"/>
+<path d="M-55 -32H-118l-20-20h-55M55 -32h78l21-21h31M55 32h83l17 22h30M-55 32h-86l-17 18h-35"/>
+</g>
+<g fill="#72f4ff" filter="url(#glow)"><circle cy="-62" r="4"/><circle cx="55" cy="-32" r="4"/><circle cx="55" cy="32" r="4"/><circle cy="62" r="4"/><circle cx="-55" cy="32" r="4"/><circle cx="-55" cy="-32" r="4"/><circle cy="-18" r="4"/><circle cy="18" r="4"/></g>
+<path d="M-23 -10L0 -24L23 -10V10L0 24L-23 10Z" fill="#0c3345" stroke="#6bf6ff" stroke-width="2"/>
+<circle r="8" fill="#5cf5ff" filter="url(#glow)"/>
+</g>
+</svg>

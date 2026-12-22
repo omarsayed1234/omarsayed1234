@@ -8,6 +8,7 @@
 
 **Generative AI · Retrieval-Augmented Generation · AI Automation · Backend Engineering**
 
+<a href="https://omar-os-five.vercel.app"><strong>Visit my portfolio ↗</strong></a> ·
 <a href="mailto:os4444197@gmail.com"><img src="https://img.shields.io/badge/Email-0F5967?style=for-the-badge&amp;logo=gmail&amp;logoColor=white" alt="Email"/></a>
 <a href="https://github.com/omarsayed1234?tab=repositories"><img src="https://img.shields.io/badge/Repositories-0F5967?style=for-the-badge&amp;logo=github&amp;logoColor=white" alt="Repositories"/></a>
 <a href="#featured-work"><img src="https://img.shields.io/badge/Selected%20work-0F5967?style=for-the-badge" alt="Selected work"/></a>
@@ -53,6 +54,12 @@ Interested in AI engineering, LLM systems, RAG, automation and backend opportuni
 ---
 
 ## Featured work
+
+### [Omar OS · Interactive AI engineering portfolio](https://omar-os-five.vercel.app)
+
+<a href="https://omar-os-five.vercel.app"><img src="https://omar-os-five.vercel.app/share" alt="Omar OS — Omar Sayed Aly, AI Engineer" width="100%"/></a>
+
+Explore seven engineering case studies, watch two project demos, or follow a 3D guide through my work. Built with Next.js, TypeScript and Three.js, with human and robot guides, dark and light themes, and reduced-motion support.
 
 ### Open-source applications
 

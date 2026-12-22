@@ -92,12 +92,13 @@ Interested in AI engineering, LLM systems, RAG, automation and backend opportuni
 </td>
 </tr>
 <tr>
-<td valign="middle"><img src="assets/procurement-case.svg" width="100%" alt="Procurement AI illustration"/></td>
+<td valign="middle"><a href="https://github.com/omarsayed1234/procurement-ai"><img src="https://raw.githubusercontent.com/omarsayed1234/procurement-ai/main/assets/overview.png" width="100%" alt="Procurement AI reviewing a fictional AED 60,000 purchase request"/></a></td>
 <td valign="top">
-<h3>Procurement AI · Enterprise assistant</h3>
-<p>Document-aware procurement prototype: policy Q&amp;A, purchase-request validation, vendor-document checks, information-gap flags and AI summaries with human approval.</p>
-<p><code>FastAPI</code> <code>Azure OpenAI</code> <code>Azure AI Search</code> <code>RAG</code></p>
-<p><sub>Prototype developed as part of AI/ML internship work.</sub></p>
+<h3><a href="https://github.com/omarsayed1234/procurement-ai">Procurement AI</a> · Enterprise assistant</h3>
+<p>Flags missing quotations and vendor documents, calculates spreadsheet totals and supports policy Q&amp;A with source titles. Procurement staff retain approval authority.</p>
+<p><code>FastAPI</code> <code>pandas</code> <code>Azure OpenAI</code> <code>Azure AI Search</code> <code>RAG</code></p>
+<p><sub>AI/ML internship prototype · Local checks verified · Azure paths tested with mocks</sub></p>
+<p><a href="https://github.com/omarsayed1234/procurement-ai">Explore source</a> · <a href="https://github.com/omarsayed1234/procurement-ai/blob/main/docs/GALLERY.md">Screenshots</a> · <a href="https://github.com/omarsayed1234/procurement-ai/blob/main/docs/VERIFICATION.md">Verification</a></p>
 </td>
 </tr>
 <tr>

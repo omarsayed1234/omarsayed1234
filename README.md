@@ -109,9 +109,8 @@ scikit-learn · TensorFlow · Keras · PyTorch · Pandas · NumPy · Matplotlib 
 <div align="center">
 <img src="https://github-profile-summary-cards.vercel.app/api/cards/profile-details?username=omarsayed1234&amp;theme=github_dark" width="95%" alt="GitHub profile activity summary"/>
 
-<img src="https://github-readme-activity-graph.vercel.app/graph?username=omarsayed1234&amp;bg_color=0b111b&amp;color=67dce9&amp;line=1cbfca&amp;point=e0fbff&amp;area=true&amp;hide_border=true" width="95%" alt="GitHub contribution activity graph"/>
 
-[View all repositories](https://github.com/omarsayed1234?tab=repositories) · [GitHub profile](https://github.com/omarsayed1234)
+[View all repositories](https://github.com/omarsayed1234?tab=repositories) · [Contribution calendar](https://github.com/omarsayed1234#contribution-activity)
 
 </div>
 
